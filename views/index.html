@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Your Dream Vacation</title>
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <div class="banner">
+        <img src="/assets/image.jpg" alt="Good looking beach sunset" />
+        <h1>Book Your Dream Vacation</h1>
+      </div>
+
+      <form id="vacation-form" action="/submit-order" method="post">
+        <fieldset>
+          <legend>Destination</legend>
+          <label for="destination">Select a destination:</label>
+          <select id="destination" name="destination">
+            <option value="">-- Select a Destination --</option>
+            <option value="ukraine">Kyiv, Ukraine</option>
+            <option value="sandiego">San Diego, USA</option>
+            <option value="dubai">Dubai, UAE</option>
+            <option value="sydney">Sydney, Australia</option>
+            <option value="rome">Rome, Italy</option>
+          </select>
+          <span id="err-destination" class="error">Please select a destination.</span>
+        </fieldset>
+
+        <div class="row">
+          <fieldset>
+            <legend>Departure Date</legend>
+            <label for="date">Choose a date:</label>
+            <input type="date" id="date" name="date" />
+            <span id="err-date" class="error">Please select a valid date.</span>
+          </fieldset>
+
+          <fieldset>
+            <legend>Number of Travelers</legend>
+            <label for="travelers">How many people?</label>
+            <input type="number" id="travelers" name="travelers" min="0" value="0">
+            <span id="err-travelers" class="error">Must be greater than 0.</span>
+          </fieldset>
+        </div>
+        
+        <!-- felt like form was small so added in comments section -->
+        <fieldset>
+          <legend>Notes</legend>
+          <label for="comment">Comments (optional):</label>
+          <textarea id="comment" name="comment" rows="4" placeholder="Any special requests?"></textarea>
+        </fieldset>
+
+        <button type="submit" id="submit-button" class="btn">Find My Vacation</button>
+      </form>
+    </section>
+
+    <footer>
+      GitHub Repository:
+      <a href="https://github.com/Elvin-code-dev/Vacation-Booking-Form" target="_blank">https://github.com/Elvin-code-dev/Vacation-Booking-Form</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(180deg, #1b3fa5, #4a90e2);
+  color: #111 ;
+}
+
+/* Main layout */
+main {
+  min-height: 100vh;
+  display: flex ;
+  flex-direction: column;
+  align-items:  center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.card {
+  width: min(900px, 92vw);
+  background:  #fff;
+  border-radius: 16px;
+  overflow: hidden ;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+}
+
+/* banner with overlay and title text */
+.banner {
+  position: relative;
+  height: 200px;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.55);
+}
+
+.banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.2), rgba(0,0,0,0.45));
+}
+
+/* title text styling */
+.banner h1 {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 0 6px 10px rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+
+/* form styling */
+form {
+  padding: 1.5rem 2rem 2rem;
+  display: flex;
+  flex-direction: column ;
+  gap: 1.2rem;
+}
+
+fieldset {
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+
+legend {
+  font-weight: 700;
+  color: #1b3fa5;
+  font-variant: small-caps;
+  font-size: 1.2rem;
+  padding: 0 .5rem ;
+}
+
+label {
+  display: block;
+  margin-top: .75rem;
+  font-weight: 600;
+}
+
+select,
+input[type="date"],
+input[type="number"],
+textarea {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: .6rem .75rem;
+  font-size: 1rem;
+  background: #f8fafc;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Error messages */
+.error {
+  display: none;
+  color: #c62828;
+  font-size: .9rem;
+  margin-top: .25rem;
+}
+
+/* gradient button look/ centered */
+#submit-button, .btn {
+  display: block;
+  margin: 1rem auto 0 auto ; 
+  padding: 1rem 2rem;
+  border: none ;
+  border-radius: 999px;
+  font-size: 1.1rem;
+  font-weight: 600 ;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(90deg, #4a90e2, #1b3fa5) ;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3) ;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+#submit-button:hover, .btn:hover {
+  background: linear-gradient(90deg, #1b3fa5, #4a90e2);
+  transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  color: #fff;
+  margin-top: 1.5rem;
+  font-size: .95rem;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* two column layout for wider screens */
+.row {
+  display: grid;
+  gap: 14px;
+}
+
+/* my usual mobile set up */
+@media (min-width: 640px) {
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* confirmation page */
+.center {
+  text-align: center;
+  padding: 40px 20px;
+}
+.center .btn {
+  margin-top: 20px;
+}
